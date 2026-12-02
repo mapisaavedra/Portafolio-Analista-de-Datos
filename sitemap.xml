@@ -2,19 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/</loc>
-    <lastmod>2025-08-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/#proyectos</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/#sobre-mi</loc>
+    <loc>https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/proyectos/almacenes-pucp.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/#contacto</loc>
+    <loc>https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/proyectos/correos-power-automate.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/proyectos/errores-sql.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/proyectos/monitor-cripto.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/proyectos/musica.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/proyectos/rpa-hogar.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/proyectos/salvamentos.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/proyectos/talleres-preferenciales.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 
-<html lang="es">
+<html data-theme="light" lang="es">
 <head>
-<meta charset="utf-8"/>
+<meta content="light" name="color-scheme"/><meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Mapi · Data Science &amp; IA</title>
 <meta content="Portafolio de Mapi (María Pia Saavedra): machine learning, automatización con IA y análisis de datos." name="description"/>
@@ -218,41 +218,69 @@ footer{padding:36px 0;color:var(--muted);font-size:.85rem;text-align:center}
 .polaroid img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:2px}
 .polaroid figcaption{font-size:.85rem;color:#2B1B24;text-align:center;padding-top:10px;line-height:1.35}
 @media(max-width:860px){.gallery{grid-template-columns:1fr 1fr;gap:18px}}
-/*DARK*/:root[data-theme="dark"]{--bg:#0E1726;--surface:#16233A;--ink:#EEF4FB;--muted:#A3B4CB;--line:#253655;--accent:#FF6F7D;--accent-2:#B49CFF;--gold:#FFD27A;--sky:#7FD3FF;--sky-soft:#143049;--soft:#3A1F2E;--soft-2:#1D2448;--shadow:6px 6px 0 #000;--a2c:#B49CFF}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0E1726;--surface:#16233A;--ink:#EEF4FB;--muted:#A3B4CB;--line:#253655;--accent:#FF6F7D;--accent-2:#B49CFF;--gold:#FFD27A;--sky:#7FD3FF;--sky-soft:#143049;--soft:#3A1F2E;--soft-2:#1D2448;--shadow:6px 6px 0 #000;--a2c:#B49CFF}}
-:root[data-theme="dark"] .card,:root[data-theme="dark"] .fact,:root[data-theme="dark"] .float,:root[data-theme="dark"] .photo,:root[data-theme="dark"] .kpi,:root[data-theme="dark"] .map li,:root[data-theme="dark"] .proj-photo{border-color:var(--line)!important;box-shadow:6px 6px 0 rgba(0,0,0,.45)}
-:root[data-theme="dark"] .contact{background:linear-gradient(150deg,#1B2C4A 10%,#0F3A55 100%);color:var(--ink);border:2px solid var(--line)}
-:root[data-theme="dark"] .contact h2,:root[data-theme="dark"] .contact p{color:var(--ink)}
-:root[data-theme="dark"] .contact .btn-ghost{border-color:var(--ink);color:var(--ink)}
-:root[data-theme="dark"] .btn-primary{background:var(--accent);color:#fff}
-:root[data-theme="dark"] .btn-ghost{border-color:var(--ink)}
-:root[data-theme="dark"] .hero h1 em{color:var(--ink)!important;background:linear-gradient(transparent 60%,#FF6F7D66 60%)}
-:root[data-theme="dark"] .polaroid{background:#FFFDF8}
-:root[data-theme="dark"] .kpi b,:root[data-theme="dark"] .kpi:nth-child(2) b,:root[data-theme="dark"] .kpi:nth-child(4) b{color:var(--sky)}
-:root[data-theme="dark"] .kpi:nth-child(odd) b{color:var(--accent)}
-:root[data-theme="dark"] .track span:nth-child(even){color:var(--sky)}
-:root[data-theme="dark"] .skills span{background:var(--soft-2);color:var(--a2c)}
-:root[data-theme="dark"] .skills span:nth-child(3n+1),:root[data-theme="dark"] .tag,:root[data-theme="dark"] .badge.wip{background:var(--sky-soft);color:var(--sky)}
-:root[data-theme="dark"] .stack span{background:var(--bg);border-color:var(--line);color:var(--muted)}
-:root[data-theme="dark"] .chip.on{background:var(--ink);color:var(--bg)}
-:root[data-theme="dark"] body{background-image:radial-gradient(rgba(255,255,255,.05) 1.2px,transparent 1.2px)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .card,:root:not([data-theme="light"]) .fact,:root:not([data-theme="light"]) .float,:root:not([data-theme="light"]) .photo,:root:not([data-theme="light"]) .kpi,:root:not([data-theme="light"]) .map li,:root:not([data-theme="light"]) .proj-photo{border-color:var(--line)!important;box-shadow:6px 6px 0 rgba(0,0,0,.45)}
-:root:not([data-theme="light"]) .contact{background:linear-gradient(150deg,#1B2C4A 10%,#0F3A55 100%);color:var(--ink);border:2px solid var(--line)}
-:root:not([data-theme="light"]) .contact h2,:root:not([data-theme="light"]) .contact p{color:var(--ink)}
-:root:not([data-theme="light"]) .contact .btn-ghost{border-color:var(--ink);color:var(--ink)}
-:root:not([data-theme="light"]) .btn-primary{background:var(--accent);color:#fff}
-:root:not([data-theme="light"]) .btn-ghost{border-color:var(--ink)}
-:root:not([data-theme="light"]) .hero h1 em{color:var(--ink)!important;background:linear-gradient(transparent 60%,#FF6F7D66 60%)}
-:root:not([data-theme="light"]) .polaroid{background:#FFFDF8}
-:root:not([data-theme="light"]) .kpi b,:root:not([data-theme="light"]) .kpi:nth-child(2) b,:root:not([data-theme="light"]) .kpi:nth-child(4) b{color:var(--sky)}
-:root:not([data-theme="light"]) .kpi:nth-child(odd) b{color:var(--accent)}
-:root:not([data-theme="light"]) .track span:nth-child(even){color:var(--sky)}
-:root:not([data-theme="light"]) .skills span{background:var(--soft-2);color:var(--a2c)}
-:root:not([data-theme="light"]) .skills span:nth-child(3n+1),:root:not([data-theme="light"]) .tag,:root:not([data-theme="light"]) .badge.wip{background:var(--sky-soft);color:var(--sky)}
-:root:not([data-theme="light"]) .stack span{background:var(--bg);border-color:var(--line);color:var(--muted)}
-:root:not([data-theme="light"]) .chip.on{background:var(--ink);color:var(--bg)}
-:root:not([data-theme="light"]) body{background-image:radial-gradient(rgba(255,255,255,.05) 1.2px,transparent 1.2px)}}
-/*ENDDARK*/</style>
+
+/*MOBILE*/
+html,body{max-width:100%;overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+img{max-width:100%;height:auto}
+.hero{isolation:isolate}
+.blob{max-width:70vw;max-height:70vw}
+@media(max-width:760px){
+ .wrap{padding:0 16px}
+ nav .wrap{height:58px}
+ .links{gap:10px}
+ .links .btn{padding:7px 12px;font-size:.85rem}
+ .lang{padding:5px 10px}
+ .icon-btn{width:34px;height:34px}
+ .hero{padding:36px 16px 40px;gap:36px}
+ .hero h1{font-size:clamp(2rem,9vw,2.6rem)}
+ .hero p.lead{font-size:1rem}
+ .blob{width:260px;height:260px;filter:blur(50px)}
+ .b1{right:-60px;top:-40px}.b2{left:-80px}
+ .photo{width:min(270px,72vw)}
+ .float{padding:8px 12px;font-size:.72rem}
+ .float b{font-size:1rem}
+ .f1{left:-6px;bottom:24px}.f2{right:-6px;top:20px}
+ section{padding:56px 0}
+ h2{font-size:clamp(1.6rem,7vw,2rem)}
+ .filters{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px;margin:22px 0}
+ .chip{flex:0 0 auto}
+ .grid{gap:16px}
+ .card{padding:20px}
+ .card.big .shot{min-height:0;padding:16px}
+ .card h3{font-size:1.25rem}
+ .kpis{grid-template-columns:1fr 1fr;gap:8px}
+ .kpi{padding:10px}.kpi b{font-size:1.4rem}.kpi span{font-size:.72rem}
+ .map li{font-size:.8rem;padding:6px 10px}
+ .about{gap:28px}
+ .facts{grid-template-columns:1fr 1fr;gap:10px}
+ .fact{padding:14px}.fact .v{font-size:1rem;overflow-wrap:anywhere}
+ .timeline{padding-left:22px}
+ .cert::before{left:-30px}
+ .gallery{grid-template-columns:1fr 1fr;gap:14px}
+ .polaroid{padding:8px 8px 10px}
+ .polaroid figcaption{font-size:.72rem}
+ .polaroid:nth-child(even){transform:rotate(2deg) translateY(10px)}
+ .contact{padding:40px 20px;border-radius:24px}
+ .contact h2 em{padding:2px 10px 4px}
+ .card:hover,.polaroid:hover{transform:none!important}
+}
+@media(max-width:380px){
+ .links a.btn{display:none}
+ .kpis{grid-template-columns:1fr}
+ .facts{grid-template-columns:1fr}
+}
+
+/*CENTER*/
+#proyectos>.wrap>.eyebrow,#proyectos>.wrap>h2,#proyectos .sub,#experiencia .eyebrow,#experiencia h2,#aprendizaje .eyebrow,#aprendizaje h2,#galeria .eyebrow,#galeria h2{text-align:center}
+#proyectos .sub{margin:0 auto}
+#experiencia .timeline,#aprendizaje .timeline{max-width:760px;margin-left:auto;margin-right:auto}
+@media(min-width:761px){.filters{justify-content:center}}
+.card .short{color:var(--muted);font-size:.98rem;margin-top:4px}
+.more{display:inline-flex;align-items:center;gap:6px;margin-top:18px;align-self:flex-start;font-weight:700;font-size:.92rem;text-decoration:none;padding:9px 16px;border:2px solid var(--ink);border-radius:999px;background:var(--surface);transition:transform .2s,box-shadow .2s}
+.more:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--sky)}
+.card.half .stack{margin-top:auto}
+</style>
 </head>
 <body>
 <div id="progress"></div>
@@ -265,7 +293,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.85rem;text-align:center}
 <a data-en="Gallery" href="#galeria">Galería</a>
 <a data-en="About me" href="#sobre-mi">Sobre mí</a>
 <button aria-label="Change language" class="lang" id="lang">EN</button>
-<button aria-label="Cambiar tema" class="icon-btn" id="theme">◐</button>
+
 <a class="btn btn-primary" href="CV_Maria_Pia_Saavedra_Chavez.pdf" target="_blank">CV ↓</a>
 </div>
 </div>
@@ -299,75 +327,12 @@ footer{padding:36px 0;color:var(--muted);font-size:.85rem;text-align:center}
 <p class="sub reveal" data-en="Machine learning, automations running today at an insurance company, and process improvement with measurable impact.">Machine learning, automatizaciones que hoy corren en una aseguradora y mejora de procesos con impacto medible.</p>
 <div class="filters"><button class="chip on" data-en="All" data-f="all">Todos</button><button class="chip" data-en="Machine Learning" data-f="ml">Machine Learning</button><button class="chip" data-en="AI" data-f="ai">IA</button><button class="chip" data-en="Automation" data-f="auto">Automatización</button><button class="chip" data-en="Process improvement" data-f="proc">Mejora de procesos</button><button class="chip" data-en="Python" data-f="python">Python</button><button class="chip" data-en="SQL" data-f="sql">SQL</button><button class="chip" data-en="Data Engineering" data-f="eng">Data Engineering</button></div>
 <div class="grid">
-<article class="card big reveal" data-cat="ml">
-<div class="shot afro">
-<div class="kpi"><b>71%</b><span data-en="accuracy across 8 genres (chance: 12.5%)">accuracy entre 8 géneros (azar: 12,5%)</span></div>
-<ul class="map">
-<li><span>Perú Negro</span><i>→</i><b>Salsa</b></li>
-<li><span>Chabuca Granda</span><i>→</i><b>Tango</b></li>
-<li><span>Susana Baca</span><i>→</i><b>MPB</b></li>
-<li><span>Novalima</span><i>→</i><b data-en="Reggaeton">Reggaetón</b></li>
-</ul>
-<p class="note" data-en="🔎 Rigor: the dataset's “Lucha Reyes” was the Mexican ranchera singer, not the Peruvian one. I removed her before she skewed the results.">🔎 Rigor: la “Lucha Reyes” del dataset era la cantante mexicana de rancheras, no la peruana. La eliminé antes de que distorsionara los resultados.</p>
-</div>
-<div class="body">
-<span class="badge" data-en="🎶 Machine Learning · Personal project">🎶 Machine Learning · Proyecto personal</span>
-<h3 data-en="Where does Afro-Peruvian music land on the Latin map?">¿Dónde cae la música afroperuana en el mapa latino?</h3>
-<p data-en="&lt;b&gt;Idea:&lt;/b&gt; I trained a model to recognize 8 Latin genres (salsa, tango, samba, reggaeton, forró, MPB, pagode, sertanejo) from Spotify audio features, then had it “listen” to Afro-Peruvian music it had never seen.&lt;br/&gt;&lt;b&gt;Data:&lt;/b&gt; ~7,000 reference songs from a 114k Kaggle dataset, 65 Afro-Peruvian tracks from a 1.2M dataset and 28 Peruvian pop songs as a control group.&lt;br/&gt;&lt;b&gt;Finding:&lt;/b&gt; there's no single Afro-Peruvian sound, and it's more atypical than average Latin music, while Peruvian pop is completely “normal”: what's different isn't being Peruvian, it's the Afro-Peruvian sound."><b>Idea:</b> entrené un modelo para reconocer 8 géneros latinos (salsa, tango, samba, reggaetón, forró, MPB, pagode y sertanejo) con las características de audio de Spotify, y luego le hice “escuchar” música afroperuana que nunca vio.<br/><b>Datos:</b> ~7 000 canciones de referencia de un dataset de Kaggle de 114 000, 65 canciones afroperuanas de otro de 1,2 millones y 28 de pop peruano como grupo de control.<br/><b>Hallazgo:</b> no hay un solo sonido afroperuano, y es más atípico que la música latina promedio, mientras que el pop peruano es completamente “normal”: lo distinto no es ser peruano, es el sonido afroperuano.</p>
-<p class="lim" data-en="Compared 3 classifiers; Gradient Boosting won. Tango and reggaeton are the easiest to recognize; Brazilian genres get confused with each other. Limitations: small Peruvian sample, no cumbia or chicha, and Spotify features don't capture specific rhythms like the cajón's.">Comparé 3 clasificadores; ganó Gradient Boosting. Tango y reggaetón son los más fáciles de reconocer; los géneros brasileños se confunden entre sí. Limitaciones: muestra peruana pequeña, sin cumbia ni chicha, y las características de Spotify no captan ritmos como el del cajón.</p>
-<div class="stack"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>UMAP</span><span>matplotlib</span></div>
-</div>
-</article><article class="card big reveal" data-cat="eng">
-<div class="shot"><img alt="Dashboard del monitor de precios" loading="lazy" src="img/monitor.jpg"/></div>
-<div class="body">
-<span class="badge" data-en="⚙️ Data pipeline · Personal project">⚙️ Pipeline de datos · Proyecto personal</span>
-<h3 data-en="A crypto monitor that runs itself, for $0">Monitor cripto que corre solo, con costo $0</h3>
-<p data-en="&lt;b&gt;Problem:&lt;/b&gt; tracking crypto by hand is slow and leaves no history to analyze.&lt;br/&gt;&lt;b&gt;What I did:&lt;/b&gt; a serverless, $0 pipeline: every hour GitHub Actions runs Python, queries CoinGecko (with retries), stores history as CSV in the repo and computes 24h/7d/30d changes, moving averages, volatility, max drawdown and correlation across BTC, ETH and SOL.&lt;br/&gt;&lt;b&gt;Result:&lt;/b&gt; a web dashboard with interactive Plotly charts, live price every minute, Telegram alerts and a “what if I had invested?” simulator."><b>Problema:</b> seguir el mercado cripto a mano es lento y no deja historial para analizar.<br/><b>Lo que hice:</b> un pipeline sin servidor y con costo $0: cada hora GitHub Actions ejecuta Python, consulta CoinGecko (con reintentos), guarda el histórico en CSV dentro del repo y calcula cambios a 24h/7d/30d, medias móviles, volatilidad, máxima caída y correlación entre BTC, ETH y SOL.<br/><b>Resultado:</b> un dashboard web con gráficos interactivos en Plotly, precio en vivo cada minuto, alertas por Telegram y un simulador de “¿y si hubiera invertido?”.</p>
-<ul>
-<li data-en="7 automated tests with a mocked API (pytest) + CI on every change">7 tests automáticos con API simulada (pytest) + CI en cada cambio</li>
-<li data-en="Alerts configurable via YAML: price thresholds and big daily moves">Alertas configurables en YAML: umbrales de precio y movimientos fuertes</li>
-<li data-en="Clean code checked with ruff">Código revisado con ruff</li>
-</ul>
-<div class="stack"><span>Python</span><span>pandas</span><span>GitHub Actions</span><span>Plotly.js</span><span>pytest</span><span>CoinGecko API</span></div>
-</div></article><article class="card half reveal" data-cat="auto">
-<span class="badge" data-en="★ In production · Pacífico">★ En producción · Pacífico</span>
-<div class="mini-chart"><i style="height:95%"></i><i style="height:80%"></i><i style="height:60%"></i><i style="height:40%"></i><i style="height:22%"></i></div>
-<h3 data-en="Smart automation: RPA for Home insurance claims">Automatización inteligente: RPA para siniestros de Hogar</h3>
-<p data-en="&lt;b&gt;Problem:&lt;/b&gt; the Home claims workflow had manual, repetitive steps eating up the team's hours.&lt;br/&gt;&lt;b&gt;What I did:&lt;/b&gt; mapped the AS-IS process, designed the TO-BE and built an RPA bot that runs those tasks end to end.&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; less manual work, fewer data-entry errors and a team focused on cases that need judgment."><b>Problema:</b> el flujo de siniestros de Hogar tenía pasos manuales y repetitivos que consumían horas del equipo.<br/><b>Lo que hice:</b> mapeé el proceso AS-IS, diseñé el TO-BE y desarrollé un bot RPA que ejecuta esas tareas de punta a punta.<br/><b>Impacto:</b> menos carga manual, menos errores de digitación y un equipo enfocado en casos que requieren criterio.</p>
-<div class="stack"><span>RPA</span><span>Python</span><span>Mapeo AS-IS / TO-BE</span></div>
-</article><article class="card half reveal" data-cat="auto">
-<span class="badge" data-en="★ In production · Pacífico">★ En producción · Pacífico</span>
-<div class="mini-chart"><i style="height:30%"></i><i style="height:55%"></i><i style="height:45%"></i><i style="height:75%"></i><i style="height:100%"></i></div>
-<h3 data-en="Emails that send themselves">Correos que se envían solos</h3>
-<p data-en="&lt;b&gt;Problem:&lt;/b&gt; follow-up emails were written and sent by hand, with a risk of slipping through.&lt;br/&gt;&lt;b&gt;What I did:&lt;/b&gt; Power Automate flows that pull the data, build the email and send it at the right moment.&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; on-time, traceable communications with zero manual effort."><b>Problema:</b> correos de seguimiento que se armaban y enviaban a mano, con riesgo de olvidos.<br/><b>Lo que hice:</b> flujos en Power Automate que toman la data, arman el correo y lo envían solos en el momento correcto.<br/><b>Impacto:</b> comunicaciones a tiempo, trazables y sin esfuerzo manual.</p>
-<div class="stack"><span>Power Automate</span><span>Outlook</span><span>Excel</span></div>
-</article><article class="card big reveal" data-cat="proc">
-<div class="shot kpis">
-<figure class="proj-photo"><img alt="Mapi presentando en XpoSTEM" loading="lazy" src="img/xpostem.jpg"/><figcaption data-en="Presenting the prototype at XpoSTEM">Presentando el prototipo en XpoSTEM</figcaption></figure>
-<div class="kpi"><b>-78%</b><span data-en="quotation time (4.5h → 1h)">tiempo de cotización (4.5h → 1h)</span></div>
-<div class="kpi"><b>-86%</b><span data-en="inventory error (7% → &lt;1%)">error de inventario (7% → &lt;1%)</span></div>
-<div class="kpi"><b>-80%</b><span data-en="waste (5–10% → &lt;1%)">mermas (5–10% → &lt;1%)</span></div>
-<div class="kpi"><b>35%</b><span data-en="estimated IRR · 2-year payback">TIR estimada · recupero en 2 años</span></div>
-</div>
-<div class="body">
-<span class="badge" data-en="🏆 Presented at XpoSTEM 2025-2">🏆 Expuesto en XpoSTEM 2025-2</span>
-<h3 data-en="Warehouse Optimization · PUCP">Optimización de Almacenes PUCP</h3>
-<p data-en="&lt;b&gt;Problem:&lt;/b&gt; the warehouse of PUCP's Gastronomy, Hospitality and Tourism faculty had unrecorded inflows, no stock alerts and high waste.&lt;br/&gt;&lt;b&gt;What I did:&lt;/b&gt; with my team, diagnosed the critical process (inventory record reconciliation) and designed a solution: OCR + image recognition for intake, a scale connected to a cloud database and a web dashboard.&lt;br/&gt;&lt;b&gt;Impact (projected):&lt;/b&gt; zero Excel rework (3h/week → 0), real-time inventory and S/15,000 in annual benefits on an S/18,000 investment."><b>Problema:</b> el almacén de la Facultad de Gastronomía, Hotelería y Turismo de la PUCP tenía ingresos sin registrar, productos sin alertas y mermas altas.<br/><b>Lo que hice:</b> con mi equipo diagnosticamos el proceso crítico (contrastación del registro de inventarios) y diseñamos la solución: OCR y reconocimiento por imagen para el registro, balanza conectada a una base de datos en la nube y un dashboard web.<br/><b>Impacto (proyectado):</b> cero retrabajo en Excel (3h/semana → 0), inventario actualizado en tiempo real y S/15,000 de beneficios anuales sobre una inversión de S/18,000.</p>
-<div class="stack"><span>Lean</span><span>AS-IS / TO-BE</span><span>OCR</span><span>Dashboard</span><span data-en="Economic evaluation">Evaluación económica</span></div>
-</div>
-</article><article class="card half reveal" data-cat="python">
-<span class="badge">Pacífico</span>
-<div class="mini-chart"><i style="height:50%"></i><i style="height:65%"></i><i style="height:58%"></i><i style="height:82%"></i><i style="height:74%"></i></div>
-<h3 data-en="Salvage sales analysis">Análisis de venta de salvamentos</h3>
-<p data-en="&lt;b&gt;Question:&lt;/b&gt; where is value lost when a totaled vehicle goes to auction?&lt;br/&gt;&lt;b&gt;What I did:&lt;/b&gt; merged and analyzed auction-process data with Python and advanced Excel.&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; actionable findings to improve turnaround and business decisions."><b>Pregunta:</b> ¿dónde se pierde valor cuando un vehículo siniestrado se subasta?<br/><b>Lo que hice:</b> crucé y analicé datos del proceso con subastadoras en Python y Excel avanzado.<br/><b>Impacto:</b> hallazgos accionables para mejorar tiempos y decisiones del negocio.</p>
-<div class="stack"><span>Python</span><span>Excel avanzado</span></div>
-</article><article class="card half reveal" data-cat="sql">
-<span class="badge">Directo</span>
-<div class="mini-chart"><i style="height:70%"></i><i style="height:45%"></i><i style="height:85%"></i><i style="height:35%"></i><i style="height:60%"></i></div>
-<h3 data-en="Error patterns with SQL">Patrones de error con SQL</h3>
-<p data-en="&lt;b&gt;Problem:&lt;/b&gt; recurring errors with no clear cause.&lt;br/&gt;&lt;b&gt;What I did:&lt;/b&gt; advanced SQL queries to measure patterns, plus root-cause and 5W2H analysis.&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; data-prioritized improvements and better user onboarding."><b>Problema:</b> errores recurrentes sin una causa clara.<br/><b>Lo que hice:</b> consultas SQL avanzadas para medir patrones, más análisis causa-raíz y 5W2H.<br/><b>Impacto:</b> mejoras priorizadas con datos y mejor onboarding de usuarios.</p>
-<div class="stack"><span>SQL</span><span>Lean</span><span>Jira</span></div>
-</article><article class="card half reveal roadmap" data-cat="ai"><span class="badge wip" data-en="🧠 Next project · AI">🧠 Próximo proyecto · IA</span>
+<article class="card half reveal" data-cat="ml"><span class="badge" data-en="🎶 Machine Learning · Personal project">🎶 Machine Learning · Proyecto personal</span><div class="mini-chart"><i style="height:45%"></i><i style="height:65%"></i><i style="height:55%"></i><i style="height:85%"></i><i style="height:100%"></i></div><h3 data-en="Where does Afro-Peruvian music land on the Latin map?">¿Dónde cae la música afroperuana en el mapa latino?</h3><p class="short" data-en="I trained a model that recognizes 8 Latin genres with 71% accuracy and used it to discover what Afro-Peruvian music sounds like.">Entrené un modelo que reconoce 8 géneros latinos con 71% de accuracy y lo usé para descubrir a qué suena la música afroperuana.</p><div class="stack"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>UMAP</span><span>matplotlib</span></div><a class="more" data-en="See more →" href="proyectos/musica.html">Ver más →</a></article><article class="card half reveal" data-cat="auto"><span class="badge" data-en="✨ New · Pacífico">✨ Nuevo · Pacífico</span>
+<div class="mini-chart"><i style="height:30%"></i><i style="height:50%"></i><i style="height:70%"></i><i style="height:85%"></i><i style="height:100%"></i></div>
+<h3 data-en="Preferred repair shops: traceability for the insured">Talleres preferenciales: trazabilidad para el asegurado</h3>
+<p class="short" data-en="Three Power Automate flows with reminders and Microsoft Forms so insured customers can know the status of their vehicle.">Tres flujos de Power Automate con recordatorios y Microsoft Forms para que el asegurado sepa en qué estado está su vehículo.</p>
+<div class="stack"><span>Power Automate</span><span>Microsoft Forms</span><span>Outlook</span></div>
+<a class="more" data-en="See more →" href="proyectos/talleres-preferenciales.html">Ver más →</a></article><article class="card half reveal" data-cat="eng"><span class="badge" data-en="⚙️ Data pipeline · Personal project">⚙️ Pipeline de datos · Proyecto personal</span><div class="mini-chart"><i style="height:45%"></i><i style="height:65%"></i><i style="height:55%"></i><i style="height:85%"></i><i style="height:100%"></i></div><h3 data-en="A crypto monitor that runs itself, for $0">Monitor cripto que corre solo, con costo $0</h3><p class="short" data-en="A pipeline that collects prices every hour, computes risk metrics and publishes an interactive dashboard, serverless and at $0 cost.">Pipeline que recolecta precios cada hora, calcula métricas de riesgo y publica un dashboard interactivo, sin servidor y con costo $0.</p><div class="stack"><span>Python</span><span>pandas</span><span>GitHub Actions</span><span>Plotly.js</span><span>pytest</span><span>CoinGecko API</span></div><a class="more" data-en="See more →" href="proyectos/monitor-cripto.html">Ver más →</a></article><article class="card half reveal" data-cat="auto"><span class="badge" data-en="★ In production · Pacífico">★ En producción · Pacífico</span><div class="mini-chart"><i style="height:95%"></i><i style="height:80%"></i><i style="height:60%"></i><i style="height:40%"></i><i style="height:22%"></i></div><h3 data-en="Smart automation: RPA for Home insurance claims">Automatización inteligente: RPA para siniestros de Hogar</h3><p class="short" data-en="A bot that runs the repetitive tasks of the Home claims process end to end, now in production.">Bot que ejecuta de punta a punta las tareas repetitivas del proceso de siniestros de Hogar, hoy en producción.</p><div class="stack"><span>RPA</span><span>Python</span><span>Mapeo AS-IS / TO-BE</span></div><a class="more" data-en="See more →" href="proyectos/rpa-hogar.html">Ver más →</a></article><article class="card half reveal" data-cat="auto"><span class="badge" data-en="★ In production · Pacífico">★ En producción · Pacífico</span><div class="mini-chart"><i style="height:30%"></i><i style="height:55%"></i><i style="height:45%"></i><i style="height:75%"></i><i style="height:100%"></i></div><h3 data-en="Emails that send themselves">Correos que se envían solos</h3><p class="short" data-en="Power Automate flows that build and send follow-up emails on their own, on time and traceable.">Flujos de Power Automate que arman y envían solos los correos de seguimiento, a tiempo y con trazabilidad.</p><div class="stack"><span>Power Automate</span><span>Outlook</span><span>Excel</span></div><a class="more" data-en="See more →" href="proyectos/correos-power-automate.html">Ver más →</a></article><article class="card half reveal" data-cat="proc"><span class="badge" data-en="🏆 Presented at XpoSTEM 2025-2">🏆 Expuesto en XpoSTEM 2025-2</span><div class="mini-chart"><i style="height:45%"></i><i style="height:65%"></i><i style="height:55%"></i><i style="height:85%"></i><i style="height:100%"></i></div><h3 data-en="Warehouse Optimization · PUCP">Optimización de Almacenes PUCP</h3><p class="short" data-en="Redesign of a warehouse inventory control with OCR, a connected scale and a dashboard: -78% quotation time (projected).">Rediseño del control de inventarios de un almacén con OCR, balanza conectada y dashboard: -78% en tiempo de cotización (proyectado).</p><div class="stack"><span>Lean</span><span>AS-IS / TO-BE</span><span>OCR</span><span>Dashboard</span><span data-en="Economic evaluation">Evaluación económica</span></div><a class="more" data-en="See more →" href="proyectos/almacenes-pucp.html">Ver más →</a></article><article class="card half reveal" data-cat="python"><span class="badge">Pacífico</span><div class="mini-chart"><i style="height:50%"></i><i style="height:65%"></i><i style="height:58%"></i><i style="height:82%"></i><i style="height:74%"></i></div><h3 data-en="Salvage sales analysis">Análisis de venta de salvamentos</h3><p class="short" data-en="Analysis of the totaled-vehicle auction process to find where value is lost.">Análisis del proceso de subasta de vehículos siniestrados para encontrar dónde se pierde valor.</p><div class="stack"><span>Python</span><span>Excel avanzado</span></div><a class="more" data-en="See more →" href="proyectos/salvamentos.html">Ver más →</a></article><article class="card half reveal" data-cat="sql"><span class="badge">Directo</span><div class="mini-chart"><i style="height:70%"></i><i style="height:45%"></i><i style="height:85%"></i><i style="height:35%"></i><i style="height:60%"></i></div><h3 data-en="Error patterns with SQL">Patrones de error con SQL</h3><p class="short" data-en="SQL queries and root-cause analysis to measure recurring errors and prioritize improvements.">Consultas SQL y análisis causa-raíz para medir errores recurrentes y priorizar mejoras.</p><div class="stack"><span>SQL</span><span>Lean</span><span>Jira</span></div><a class="more" data-en="See more →" href="proyectos/errores-sql.html">Ver más →</a></article><article class="card half reveal roadmap" data-cat="ai"><span class="badge wip" data-en="🧠 Next project · AI">🧠 Próximo proyecto · IA</span>
 <div class="mini-chart"><i style="height:35%"></i><i style="height:55%"></i><i style="height:70%"></i><i style="height:85%"></i><i style="height:100%"></i></div>
 <h3 data-en="AI claims assistant">Asistente con IA para siniestros</h3><p data-en="An LLM assistant that reads claim documents (with synthetic data), extracts key fields and classifies each case.">Un asistente con LLM que lee documentos de siniestros (con datos ficticios), extrae los campos clave y clasifica cada caso.</p><div class="stack"><span>Python</span><span>LLMs</span><span>Extracción de datos</span></div></article><article class="card half reveal roadmap" data-cat="eng"><span class="badge wip" data-en="⚙️ Next project · Data Eng">⚙️ Próximo proyecto · Data Eng</span>
 <div class="mini-chart"><i style="height:35%"></i><i style="height:55%"></i><i style="height:70%"></i><i style="height:85%"></i><i style="height:100%"></i></div>
@@ -460,12 +425,7 @@ if(fine){document.querySelectorAll('.card').forEach(c=>{
   c.addEventListener('mouseleave',()=>c.style.transform='')});
  document.addEventListener('click',ev=>{for(let i=0;i<3;i++){const l=document.createElement('span');l.className='laptop';l.textContent='💻';l.style.left=(ev.clientX+(Math.random()*40-20))+'px';l.style.top=(ev.clientY-10)+'px';l.style.animationDelay=i*.06+'s';document.body.appendChild(l);setTimeout(()=>l.remove(),1200)}});}
 const root=document.documentElement;
-try{const t=localStorage.getItem('theme');if(t)root.dataset.theme=t;}catch(e){}
-document.getElementById('theme').onclick=()=>{
-  const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
-  root.dataset.theme=dark?'light':'dark';
-  try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}
-};
+
 document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{
   document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');
   document.querySelectorAll('.card').forEach(k=>{const show=c.dataset.f==='all'||k.dataset.cat===c.dataset.f;k.classList.toggle('hide',!show);if(show){k.classList.remove('pop');void k.offsetWidth;k.classList.add('pop')}});
