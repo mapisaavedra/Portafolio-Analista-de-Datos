@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Perfil de María Pia Saavedra: analista de datos, procesos y automatización.">
+<meta name="robots" content="noindex">
+<title>María Pia Saavedra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a one-page referral a manager forwards to GDH
+   IDEA a claims file that closes itself: her automations as stations on one route
+   PICTURE the route of three automations in production at Pacífico, drawn large
+   COLOUR white ground, navy ink fields #1b3a6b, sky #8ed1f5 support, red #d7263d accent
+   TYPE Hanken Grotesk 800 display + Hanken Grotesk text
+   LAYOUT laptop: navy band with name + ask left, contact right; route full width under it. phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a2b);--ink:light-dark(#16202e,#eef3f9);--muted:light-dark(#566273,#a9b6c6);--navy:#1b3a6b;--sky:#8ed1f5;--skysoft:light-dark(#e6f4fc,#17324a);--red:light-dark(#d7263d,#ff6a7a);--line:light-dark(#d9e1ea,#2a3b52);--card:light-dark(#f6f9fc,#15243a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1180px;margin:0 auto}
+.top{background:var(--navy);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(32px,5vw,64px))}
+.head{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:end}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;font-weight:800}
+.role{font-size:18px;color:#cfe6f6;margin:0 0 18px}
+.ask{font-size:19px;line-height:1.5;max-width:60ch;margin:0}
+.ask b{color:var(--sky)}
+.contact{display:grid;gap:10px;font-size:15px}
+.contact a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:10px 14px;display:flex;justify-content:space-between;gap:12px}
+.contact a:hover{background:rgba(255,255,255,.08)}
+.contact span{color:#cfe6f6}
+.contact a b{overflow-wrap:anywhere;font-weight:600}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.15;letter-spacing:-.02em;margin:0 0 8px;font-weight:800}
+.lead{color:var(--muted);margin:0 0 26px;max-width:70ch}
+.route{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.route::before{content:"";position:absolute;left:8%;right:8%;top:34px;height:6px;border-radius:6px;background:linear-gradient(90deg,var(--sky),var(--navy),var(--red))}
+.st{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:78px 22px 22px}
+.dot{position:absolute;top:16px;left:22px;width:42px;height:42px;border-radius:50%;background:var(--bg);border:6px solid var(--navy);display:grid;place-items:center;font-weight:800;font-size:15px;color:var(--navy)}
+.st:nth-child(1) .dot{border-color:#5bb8e8;color:#2b7fb0}
+.st:nth-child(3) .dot{border-color:var(--red);color:var(--red)}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--skysoft);color:light-dark(#1f6e9c,#8ed1f5);margin-bottom:10px}
+.tag.new{background:light-dark(#fde8eb,#3a1a24);color:var(--red)}
+.st h3{font-size:20px;line-height:1.2;margin:0 0 8px;letter-spacing:-.01em}
+.st p{margin:0;color:var(--muted);font-size:15.5px}
+.tools{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+.tools span{font-size:13px;border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+ul.why{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+ul.why li{padding-left:28px;position:relative}
+ul.why li::before{content:"";position:absolute;left:0;top:8px;width:14px;height:14px;border-radius:4px;background:var(--red)}
+.roles{display:grid;gap:10px}
+.roles div{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.roles b{font-weight:700}
+.roles span{color:var(--muted);font-size:15px;text-align:right}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.skills span{background:var(--skysoft);border-radius:999px;padding:5px 12px;font-size:14.5px;font-weight:600}
+.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.proj div{border-top:4px solid var(--navy);padding-top:12px}
+.proj div:nth-child(2){border-color:var(--sky)}.proj div:nth-child(3){border-color:var(--red)}
+.proj h3{font-size:18px;margin:0 0 6px;line-height:1.25}
+.proj p{margin:0;color:var(--muted);font-size:15px}
+.alt{background:var(--card);border-block:1px solid var(--line)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--muted);font-size:14px}
+.foot a{color:var(--ink);font-weight:700}
+@media(max-width:860px){.head,.two{grid-template-columns:1fr;gap:26px}.route,.proj{grid-template-columns:1fr}.route::before{left:43px;right:auto;top:30px;bottom:30px;width:6px;height:auto;background:linear-gradient(180deg,var(--sky),var(--navy),var(--red))}.st{padding:20px 20px 20px 84px}.dot{top:20px;left:20px}}
+</style>
+</head>
+<body>
+<header class="band top">
+  <div class="in head">
+    <div>
+      <h1>María Pia Saavedra Chavez</h1>
+      <p class="role">Practicante de Siniestros Vehiculares · Pacífico Seguros · Ingeniería Industrial PUCP, último ciclo</p>
+      <p class="ask">Busco mi primer puesto como <b>analista de datos, procesos o automatización</b> dentro del grupo. Mis automatizaciones ya están en producción en Pacífico, conozco el negocio de seguros desde adentro y puedo aportar desde el primer día.</p>
+    </div>
+    <div class="contact">
+      <a href="https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/"><span>Portafolio</span><b>mapisaavedra.github.io</b></a>
+      <a href="https://www.linkedin.com/in/mariapiasaavedra111/"><span>LinkedIn</span><b>mariapiasaavedra111</b></a>
+      <a href="https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/CV_Maria_Pia_Saavedra_Chavez.pdf"><span>CV</span><b>Descargar PDF</b></a>
+      <a href="mailto:mariapiasaavedrachavez@gmail.com"><span>Correo</span><b>mariapiasaavedrachavez@gmail.com</b></a>
+    </div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="in">
+    <h2>Tres procesos de Pacífico que ya funcionan solos</h2>
+    <p class="lead">Cada automatización empezó mapeando el proceso (AS-IS / TO-BE) y terminó en una solución que hoy usa el equipo.</p>
+    <div class="route">
+      <article class="st"><div class="dot">1</div><span class="tag">En producción</span>
+        <h3>RPA para siniestros de Hogar</h3>
+        <p>Un bot que ejecuta de punta a punta las tareas repetitivas del flujo, con menos carga manual y menos errores de digitación.</p>
+        <div class="tools"><span>RPA</span><span>Python</span><span>AS-IS / TO-BE</span></div></article>
+      <article class="st"><div class="dot">2</div><span class="tag">En producción</span>
+        <h3>Correos de seguimiento automáticos</h3>
+        <p>Flujos que arman y envían solos las comunicaciones de seguimiento, a tiempo y con trazabilidad.</p>
+        <div class="tools"><span>Power Automate</span><span>Outlook</span><span>Excel</span></div></article>
+      <article class="st"><div class="dot">3</div><span class="tag new">Lo más reciente</span>
+        <h3>Talleres preferenciales</h3>
+        <p>Tres flujos con recordatorios a los talleres y Microsoft Forms, para que el asegurado sepa en qué estado está su vehículo.</p>
+        <div class="tools"><span>Power Automate</span><span>Microsoft Forms</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="in two">
+    <div>
+      <h2>Por qué recomendarla</h2>
+      <ul class="why">
+        <li><b>Lleva las mejoras hasta el final:</b> no se queda en el diagnóstico, implementa la solución y la deja funcionando.</li>
+        <li><b>Conoce el negocio:</b> siniestros, talleres, salvamentos y la coordinación con áreas como Planeamiento.</li>
+        <li><b>Combina procesos y datos:</b> Lean, causa raíz y 5W2H, con SQL, Python y Power BI para medir con KPIs.</li>
+        <li><b>Trabaja bien con otros:</b> coordina con áreas y proveedores y hace seguimiento a los acuerdos.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Puestos donde encaja</h2>
+      <div class="roles">
+        <div><b>Data y gestión comercial</b><span>Power BI, SQL, automatización</span></div>
+        <div><b>Procesos y mejora continua</b><span>AS-IS / TO-BE, Lean, causa raíz</span></div>
+        <div><b>Cumplimiento y riesgos</b><span>Indicadores, controles, alertas</span></div>
+        <div><b>Experiencia del colaborador</b><span>People Analytics, Power Automate</span></div>
+      </div>
+      <div class="skills" style="margin-top:20px">
+        <span>Power Automate</span><span>RPA</span><span>Power BI</span><span>SQL</span><span>Python</span><span>Excel avanzado</span><span>Microsoft Forms</span><span>IA generativa</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>Otros proyectos</h2>
+    <p class="lead">Detalle completo de cada uno en su portafolio.</p>
+    <div class="proj">
+      <div><h3>Optimización de Almacenes PUCP</h3><p>Expuesto en XpoSTEM 2025-2. Mejoras proyectadas de -78% en tiempo de cotización y -86% en error de inventario, con TIR estimada de 35%.</p></div>
+      <div><h3>Monitor de precios automatizado</h3><p>Pipeline en Python que recolecta datos cada hora, calcula indicadores de riesgo y publica un dashboard, con costo $0.</p></div>
+      <div><h3>Machine Learning</h3><p>Clasificador de 8 géneros musicales con 71% de accuracy, frente a 12,5% del azar.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band alt">
+  <div class="in foot">
+    <span>Ingeniería Industrial PUCP · concentración en Business Analytics · Español, inglés avanzado</span>
+    <a href="https://mapisaavedra.github.io/Portafolio-Analista-de-Datos/">Ver portafolio completo →</a>
+  </div>
+</footer>
+</body>
+</html>
